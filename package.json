@@ -1,0 +1,29 @@
+{
+  "name": "flag-reality-check",
+  "version": "0.1.0",
+  "description": "Discover and test Flagsmith feature flag states",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test:chemlab": "tsx --test chemlab/test/experience.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": "true",
+  "bin": {
+    "flagcheck": "dist/index.js"
+  }
+}

@@ -1,0 +1,33 @@
+﻿{
+    "environment":  "Development",
+    "projectId":  1,
+    "identities":  [
+                       {
+                           "identifier":  "teacher-demo-001",
+                           "traits":  {
+                                          "role":  "teacher"
+                                      }
+                       },
+                       {
+                           "identifier":  "beta-student-demo-001",
+                           "traits":  {
+                                          "role":  "student",
+                                          "beta":  true
+                                      }
+                       },
+                       {
+                           "identifier":  "standard-student-demo-001",
+                           "traits":  {
+                                          "role":  "student",
+                                          "beta":  false
+                                      }
+                       },
+                       {
+                           "identifier":  "standard-student-demo-002",
+                           "traits":  {
+                                          "role":  "student",
+                                          "beta":  false
+                                      }
+                       }
+                   ]
+}

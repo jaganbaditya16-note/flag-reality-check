@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+.flagcheck/
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Local Flagsmith development infrastructure
+docker-compose.yml
