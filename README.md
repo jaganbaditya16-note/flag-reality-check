@@ -50,17 +50,17 @@ Flag Reality Check helps developers test different observed flag configurations 
 
 
 
-1\. Load representative identities and traits from `flagcheck.config.json`.
+1. Load representative identities and traits from `flagcheck.config.json`.
 
-2\. Evaluate each identity through the Flagsmith Identity API.
+2. Evaluate each identity through the Flagsmith Identity API.
 
-3\. Normalize evaluated feature states.
+3. Normalize evaluated feature states.
 
-4\. Group identities with identical feature configurations.
+4. Group identities with identical feature configurations.
 
-5\. Run the configured application test command for each distinct state.
+5. Run the configured application test command for each distinct state.
 
-6\. Save the results to `.flagcheck/latest-report.json`.
+6. Save the results to `.flagcheck/latest-report.json`.
 
 
 
