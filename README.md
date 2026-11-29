@@ -451,10 +451,47 @@ flag-reality-check/
 ```
 
 
+## Where can Flag Reality Check be used?
+
+Flag Reality Check is useful for software applications that use Flagsmith to provide different experiences based on user traits, subscription plans, roles, or rollout groups.
+
+Some practical use cases include:
+
+### 1. SaaS applications
+
+Test different feature configurations for Free, Pro, Business, and Enterprise customer groups.
+
+### 2. Beta testing and gradual rollouts
+
+Evaluate representative beta users and standard users before releasing a feature to a wider audience.
+
+### 3. Education platforms
+
+Test different configurations for students, teachers, and administrators.
+
+### 4. Multi-tenant applications
+
+Test configurations for different organizations, account types, and user roles.
+
+### 5. Applications with interacting feature flags
+
+Test combinations of features to identify application behavior problems that might not appear when each feature is tested independently.
+
+For each use case, developers configure representative identities and traits in `flagcheck.config.json`.
+
+**Scope:** The current CLI evaluates only the configured identities. It does not automatically discover every theoretically possible feature configuration.
+
+## Who benefits from Flag Reality Check?
+
+- **Developers:** Verify application behavior across different feature-flag configurations.
+- **QA engineers:** Run automated tests against distinct observed configurations and avoid duplicate test runs.
+- **Platform and release engineers:** Use the CLI as part of a repeatable testing workflow.
+- **Development teams using Flagsmith:** Identify configuration-specific problems before releasing application changes.
+
+The tool is designed primarily for developers and testing teams who already use Flagsmith.
+
 
 ## Current limitations
-
-
 
 - Discovery is limited to configured identities and traits.
 
